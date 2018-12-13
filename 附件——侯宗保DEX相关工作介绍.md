@@ -5,7 +5,8 @@
 
 #### 网页版DEX -- Circulr DEX
 
-- 在线地址：<a target="blank" href="https://circulr.loopring.io">https://circulr.loopring.io</a>
+- 在线地址：<a target="_blank" href="https://circulr.loopring.io">https://circulr.loopring.io</a>
+- 在线地址：[https://circulr.loopring.io](https://circulr.loopring.io){:target="_blank"}
 - 开源地址：暂未开源
 - 侯宗保贡献率（56%贡献率，729次提交） [查看代码贡献截图](http://assets.suligefw.gov.cn/updex-contributors.png)
 - 侯宗保贡献：前端架构，核心功能实现，组件封装，性能优化，UI设计，交互设计
