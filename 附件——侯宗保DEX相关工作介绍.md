@@ -1,14 +1,11 @@
 
-
-# 附件——侯宗保DEX相关工作介绍
-
 ## 一、DEX产品整体简介
 
 在路印工作期间，我作为路印产品负责人和前端开发负责人，对DEX做了很多产品和前端技术层面的思考和探索，并先后完成了多个版本的DEX。
 
 #### 网页版DEX -- Circulr DEX
 
-- 在线地址：[https://circulr.loopring.io](https://circulr.loopring.io)
+- 在线地址：<a target="blank" href="https://circulr.loopring.io">https://circulr.loopring.io</a>
 - 开源地址：暂未开源
 - 侯宗保贡献率（56%贡献率，729次提交） [查看代码贡献截图](http://assets.suligefw.gov.cn/updex-contributors.png)
 - 侯宗保贡献：前端架构，核心功能实现，组件封装，性能优化，UI设计，交互设计
